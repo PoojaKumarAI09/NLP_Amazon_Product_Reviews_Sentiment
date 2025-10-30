@@ -1,0 +1,2 @@
+naive_bayes: acc=0.3333, F1(pos)=0.5000, F1(neg)=0.0000
+linear_svm: acc=0.3333, F1(pos)=0.5000, F1(neg)=0.0000
